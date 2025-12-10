@@ -1,0 +1,8 @@
+{
+  "sources": [
+    { "value": "all", "name": "All" },
+    { "value": "nba", "name": "NBA" },
+    { "value": "espn", "name": "Espn" },
+    { "value": "slam", "name": "Slam" }
+  ]
+}
